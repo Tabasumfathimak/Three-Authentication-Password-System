@@ -1,0 +1,7 @@
+{
+    "admin": {
+        "password": "1234",
+        "security_question": "Your favorite color?",
+        "security_answer": "blue"
+    }
+}
